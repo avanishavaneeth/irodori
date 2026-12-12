@@ -5,7 +5,7 @@ from your wallpaper by Matugen (Material You). Calm, rounded, consistent, and Ja
 
 ## Install
 ```bash
-git clone https://github.com/<you>/irodori.git ~/irodori
+git clone https://github.com/avanishavaneeth/irodori.git ~/irodori
 cd ~/irodori
 ./install.sh --dry-run     # preview; nothing is changed
 ./install.sh               # symlinks into ~/.config, backing up what exists
