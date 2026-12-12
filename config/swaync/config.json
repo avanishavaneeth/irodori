@@ -1,0 +1,47 @@
+{
+  "positionX": "right",
+  "positionY": "bottom",
+  "layer": "overlay",
+  "layer-shell": true,
+  "layer-shell-cover-screen": true,
+  "cssPriority": "user",
+  "control-center-positionX": "right",
+  "control-center-positionY": "top",
+  "control-center-width": 380,
+  "control-center-margin-top": 10,
+  "control-center-margin-right": 10,
+  "control-center-margin-bottom": 10,
+  "notification-window-width": 360,
+  "timeout": 3,
+  "timeout-low": 3,
+  "timeout-critical": 0,
+  "notification-grouping": true,
+  "relative-timestamps": true,
+  "keyboard-shortcuts": true,
+  "widgets": [
+    "title",
+    "dnd",
+    "notifications",
+    "scripts"
+  ],
+  "widget-config": {
+    "title": {
+      "text": "Notifications",
+      "clear-all-button": true,
+      "button-text": "Clear All"
+    },
+    "dnd": {
+      "text": "Do Not Disturb"
+    },
+    "notifications": {
+      "vexpand": false
+    },
+    "scripts": {
+      "notification-sound": {
+        "exec": "paplay /usr/share/sounds/freedesktop/stereo/message-new-instant.oga",
+        "urgency": "Normal",
+        "run-on": "receive"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Logs/temp
+*.log
+/tmp/
+
+# Local backups/runtime artifacts
+docs/backups/*/*.tmp
+*.bak.tmp
+
+# Do not commit secrets
+.env
+.env.*
+*.key
+*.pem

@@ -1,0 +1,9 @@
+* {
+    bg-col:         #1d1010;
+    bg-col-light:   #2b1c1c;
+    border-col:     #a38b8c;
+    selected-col:   #92002a;
+    fg-col:         #f8dcdc;
+    fg-muted:       #dbc0c1;
+    highlight-col:  #ffdadb;
+}

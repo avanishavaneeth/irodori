@@ -1,0 +1,253 @@
+@import "colors.css";
+
+/* ==========================================
+   GLOBAL
+   (no background here on purpose, or the
+   white corners come back)
+   ========================================== */
+
+* {
+    font-family: "JetBrainsMono Nerd Font Propo";
+    font-size: 13px;
+    min-height: 0;
+    border: none;
+    color: @highlight;
+    transition: background-color 180ms ease, color 180ms ease;
+}
+
+/* ==========================================
+   WINDOW: fully transparent, no shape
+   ========================================== */
+
+window#waybar,
+window#waybar.background,
+window#waybar.top,
+window#waybar.empty {
+    background: transparent;
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+/* ==========================================
+   THE "PAPER": slim rounded floating bar
+   ========================================== */
+window#waybar > box {
+    background-color: alpha(@dark-9, 0.41);
+    border-radius: 14px;
+    border: 0px solid @dark-8;
+}
+
+.modules-left  { padding-left: 3px; }
+.modules-right { padding-right: 3px; }
+
+/* ==========================================
+   INNER PILLS (slim)
+   ========================================== */
+
+#custom-os,
+#submap,
+#battery,
+#bluetooth,
+#network,
+#custom-notification,
+#custom-power,
+#custom-hyprsunset,
+#pulseaudio,
+#custom-layout,
+#custom-window-clock {
+    background: @dark-8;
+    border-radius: 10px;
+    padding: 0 8px;
+    margin: 3px 2px;
+}
+
+#custom-os:hover,
+#custom-notification:hover,
+#custom-power:hover,
+#custom-hyprsunset:hover,
+#bluetooth:hover,
+#network:hover,
+#custom-window-clock:hover {
+    background: @dark-7;
+}
+
+/* ==========================================
+   OS LOGO
+   ========================================== */
+
+#custom-os {
+    padding: 0 10px;
+}
+
+/* ==========================================
+   WORKSPACES
+   ========================================== */
+
+#workspaces {
+    background: @dark-8;
+    border-radius: 10px;
+    margin: 3px 2px;
+    padding: 0 2px;
+}
+
+#workspaces button {
+    padding: 0 7px;
+    margin: 2px 1px;
+    background: transparent;
+    border-radius: 8px;
+    color: @dark-5;
+}
+
+#workspaces button:hover {
+    background: @dark-7;
+    color: @highlight;
+}
+
+/* softer active highlight, follows the wallpaper palette */
+#workspaces button.active {
+    background: mix(@highlight, @dark-8, 0.35);
+    color: @highlight;
+    font-weight: 700;
+}
+
+#workspaces button.urgent {
+    background: #e35149;
+    color: @dark-9;
+}
+
+/* ==========================================
+   CENTER: window / clock
+   ========================================== */
+
+#custom-window-clock {
+    padding: 0 14px;
+}
+
+/* ==========================================
+   MEDIA (no pill, sits on the bar)
+   ========================================== */
+
+#custom-media-animation,
+#custom-media-now-playing,
+#custom-media-time {
+    background: transparent;
+    padding: 0;
+    margin: 0;
+}
+
+#custom-media-animation   { font-size: 11px; margin: 0 5px 0 8px; }
+#custom-media-now-playing { margin-right: 5px; }
+#custom-media-time        { color: @dark-5; font-size: 11px; margin-right: 5px; }
+
+/* ==========================================
+   CPU CAT (24px font was forcing the bar taller)
+   ========================================== */
+
+#custom-cpucat {
+    font-family: "Waycat";
+    font-size: 18px;
+    padding: 0 6px;
+    background: transparent;
+}
+
+/* ==========================================
+   QUICK DRAWER
+   ========================================== */
+
+#custom-quick-arrow {
+    font-size: 14px;
+    padding: 0 6px;
+    min-width: 16px;
+    color: @highlight;
+}
+
+#custom-quick-arrow:hover {
+    color: @dark-5;
+}
+
+/* ==========================================
+   STATES
+   ========================================== */
+
+#battery.warning:not(.charging)  { color: #e5a84b; }
+#battery.critical:not(.charging) { color: #e35149; }
+
+#network.disconnected { color: #e35149; }
+
+#custom-notification.none { color: @dark-5; }
+#custom-notification.dnd-none,
+#custom-notification.dnd-notification { color: #e35149; }
+
+#submap {
+    background: #e35149;
+    color: @dark-9;
+    font-weight: 700;
+}
+
+/* ==========================================
+   VOLUME
+   ========================================== */
+
+#pulseaudio.muted { color: @dark-5; }
+
+#pulseaudio-slider {
+    padding: 0;
+    margin: 0 4px 0 2px;
+}
+
+#pulseaudio-slider slider {
+    all: unset;
+    min-height: 0;
+    min-width: 0;
+    opacity: 0;
+    background-image: none;
+    box-shadow: none;
+}
+
+#pulseaudio-slider trough {
+    min-height: 4px;
+    min-width: 44px;
+    border-radius: 999px;
+    background: @dark-7;
+}
+
+#pulseaudio-slider highlight {
+    min-width: 4px;
+    border-radius: 999px;
+    background: @highlight;
+}
+
+/* ==========================================
+   POWER
+   ========================================== */
+
+#custom-power {
+    padding: 0 10px;
+}
+
+/* ==========================================
+   TOOLTIPS
+   ========================================== */
+
+tooltip {
+    background: @dark-9;
+    border: 1px solid @dark-7;
+    border-radius: 10px;
+    padding: 4px 8px;
+}
+
+tooltip label {
+    color: @highlight;
+}
+
+#custom-obs {
+    background: @dark-8;
+    border-radius: 10px;
+    padding: 0 8px;
+    margin: 3px 2px;
+}
+
+#custom-obs.off { padding: 0; margin: 0; background: transparent; }
+#custom-obs.recording { background: #e35149; color: @dark-9; font-weight: 700; }

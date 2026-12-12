@@ -1,0 +1,15 @@
+ani-cli
+apple_cursor
+cbonsai
+gtk4-live-css
+lavat-git
+mpvpaper
+oh-my-posh-bin-debug
+pokemon-colorscripts-git
+quickshell-git
+spicetify-cli
+spotify
+yay
+yay-debug
+zen-browser-bin
+zscroll-git

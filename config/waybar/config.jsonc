@@ -1,0 +1,218 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 35,
+  "margin-top": 4,
+  "margin-left": 10,
+  "margin-right": 10,
+  "margin-bottom": 2,
+  "spacing": 1,
+  "modules-left": [
+    "custom/os",
+    "hyprland/workspaces",
+    "group/media"
+  ],
+  "modules-center": [
+    "custom/window-clock"
+  ],
+  "modules-right": [
+    "custom/obs",
+    "custom/cpucat",
+    "group/quick",
+    "custom/layout",
+    "battery",
+    "custom/power"
+  ],
+  "custom/os": {
+    "format": " 󰣇 ",
+    "tooltip": false,
+    "on-click": "rofi -show drun"
+  },
+  // "hyprland/workspaces": {
+  //   "format": "{icon}",
+  //   "format-icons": {
+  //      "active": "●",
+  //      "default": "○"
+  // },
+  // "disable-scroll": true,
+  // "all-outputs": true
+  // },
+  "custom/cpucat": {
+    "exec": "~/.config/waybar/custom_modules/media/catloop.sh",
+    "tooltip": false
+  },
+  "group/quick": {
+    "orientation": "horizontal",
+    "drawer": {
+      "click-to-reveal": true,
+      "transition-duration": 300,
+      "transition-left-to-right": false
+    },
+    "modules": [
+      "custom/quick-arrow",
+      "custom/hyprsunset",
+      "hyprland/submap",
+      "group/volume",
+      "bluetooth",
+      "network",
+      "custom/notification"
+    ]
+  },
+  "custom/quick-arrow": {
+    "max-length": 70,
+    "format": " ☰",
+    "tooltip": false
+  },
+  "battery": {
+    "interval": 60,
+    "format": "{icon} {capacity}%",
+    "format-icons": {
+      "default": [
+        "󰂎",
+        "󰁺",
+        "󰁻",
+        "󰁼",
+        "󰁽",
+        "󰁾",
+        "󰁿",
+        "󰂀",
+        "󰂁",
+        "󰂂",
+        "󰁹"
+      ],
+      "charging": [
+        "󰢟",
+        "󰢜",
+        "󰂆",
+        "󰂇",
+        "󰂈",
+        "󰢝",
+        "󰂉",
+        "󰢞",
+        "󰂊",
+        "󰂋",
+        "󰂅"
+      ]
+    }
+  },
+  "bluetooth": {
+    "format": "",
+    "format-disabled": "",
+    "format-connected": " {num_connections}",
+    "tooltip-format": "{controller_alias}\t{controller_address}",
+    "tooltip-format-connected": "{controller_alias}\t{controller_address}\n\n{device_enumerate}",
+    "tooltip-format-enumerate-connected": "{device_alias}\t{device_address}",
+    "on-click": "qs ipc call connectionpanel bluetooth"
+  },
+  "custom/notification": {
+    "tooltip": true,
+    "format": "{icon}",
+    "format-icons": {
+      "notification": "󰂚",
+      "none": "󰂜",
+      "dnd-notification": "󰂛",
+      "dnd-none": "󰂛"
+    },
+    "return-type": "json",
+    "interval": 1,
+    "exec-if": "which qs",
+    "exec": "qs ipc call notifications status 2>/dev/null || echo '{\"alt\":\"none\"}'",
+    "on-click": "qs ipc call notifications toggle",
+    "on-click-right": "qs ipc call notifications toggleDnd",
+    "on-click-middle": "qs ipc call notifications clear",
+    "escape": true
+  },
+  "network": {
+    "format": "",
+    "format-wifi": "",
+    "format-ethernet": "",
+    "format-disconnected": "󰤭",
+    "tooltip-format": "{ifname} via {gwaddr} 󰊗",
+    "tooltip-format-wifi": "{essid} ({signalStrength}%) ",
+    "tooltip-format-ethernet": "{ifname} ",
+    "tooltip-format-disconnected": "󰖪",
+    "max-length": 50,
+    "on-click": "qs ipc call connectionpanel wifi"
+  },
+  "pulseaudio": {
+    "format": "{icon}",
+    "format-muted": "",
+    "format-icons": {
+      "default": [
+        "",
+        ""
+      ]
+    },
+    "scroll-step": 1,
+    "ignored-sinks": [
+      "Easy Effects Sink"
+    ],
+    "on-click": "pavucontrol"
+  },
+  "pulseaudio/slider": {
+    "min": 0,
+    "max": 100,
+    "orientation": "horizontal"
+  },
+  "group/volume": {
+    "orientation": "horizontal",
+    "modules": [
+      "pulseaudio",
+      "pulseaudio/slider"
+    ]
+  },
+  "group/media": {
+    "orientation": "horizontal",
+    "modules": [
+      "custom/media-animation",
+      "custom/media-now-playing",
+      "custom/media-time"
+    ]
+  },
+  "custom/media-now-playing": {
+    "exec": "~/.config/waybar/custom_modules/media/media-now-playing.sh",
+    "escape": true,
+    "tooltip": false,
+    "on-click": "qs ipc call musicwidget toggle"
+  },
+  "custom/media-animation": {
+    "exec": "~/.config/waybar/custom_modules/media/media-animation.sh",
+    "tooltip": false
+  },
+  "custom/media-time": {
+    "exec": "~/.config/waybar/custom_modules/media/media-time.sh",
+    "escape": true,
+    "interval": 1,
+    "tooltip": false
+  },
+  "custom/power": {
+    "format": "⏻",
+    "tooltip": false,
+    "on-click": "qs ipc call powermenu toggle"
+  },
+  "custom/hyprsunset": {
+    "format": "󰖔",
+    "tooltip": false,
+    "on-click": "~/.config/waybar/custom_modules/media/hyprsunset.sh"
+  },
+  "custom/window-clock": {
+    "exec": "~/.config/waybar/custom_modules/media/window-clock.sh",
+    "return-type": "json",
+    "interval": 1,
+    "format": "{}",
+    "on-click": "qs ipc call clockdrawer toggle",
+    "tooltip": false
+  },
+  "custom/layout": {
+    "exec": "~/.config/waybar/custom_modules/media/layout.sh",
+    "return-type": "json",
+    "interval": 1,
+    "format": "{}"
+  },
+  "custom/obs": {
+    "exec": "~/.config/waybar/custom_modules/media/obs-status.sh",
+    "return-type": "json",
+    "interval": 1,
+    "format": "{}"
+  }
+}

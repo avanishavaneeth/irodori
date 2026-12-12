@@ -1,0 +1,28 @@
+# secrets & credentials
+.env
+.env.*
+*.pem
+*.key
+*.token
+hosts.yml
+service.json
+# browser / app state
+zen/
+obsidian/
+spotify/
+kdeconnect/
+# generated & machine-specific
+__pycache__/
+*.pyc
+*.bak
+*.bak.*
+*.backup-*
+*.pre-themectl
+fish_variables
+backups/
+*.log
+
+# exported system reports contain hostname and disk serials
+system-report*
+*-report-*.json
+*-report-*.csv

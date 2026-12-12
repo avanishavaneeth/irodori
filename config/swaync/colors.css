@@ -1,0 +1,14 @@
+@define-color cc-bg #1e1010;
+@define-color noti-bg #2b1c1b;
+@define-color noti-bg-hover #362626;
+@define-color noti-border #554242;
+
+@define-color text-color #f8dcdb;
+@define-color text-secondary #dbc0bf;
+
+@define-color accent #ffb3b2;
+@define-color accent-text #680014;
+
+@define-color warning #feb788;
+@define-color critical #ffb4ab;
+

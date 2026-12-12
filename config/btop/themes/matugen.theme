@@ -1,0 +1,59 @@
+# Main background
+theme[main_bg]="#1d1010"
+
+# Main text
+theme[main_fg]="#f8dcdc"
+
+# Box titles
+theme[title]="#ffb2b7"
+
+# Highlighted text
+theme[hi_fg]="#ffb2b7"
+
+# Selected process
+theme[selected_bg]="#362627"
+theme[selected_fg]="#ffb2b7"
+
+# Inactive text
+theme[inactive_fg]="#a38b8c"
+
+# CPU and memory graph gradients
+theme[graph_text]="#f8dcdc"
+theme[meter_bg]="#2b1c1c"
+theme[proc_misc]="#f6b8a9"
+
+# CPU colors
+theme[cpu_box]="#ffb2b7"
+theme[cpu_start]="#ffb2b7"
+theme[cpu_mid]="#f6b8a9"
+theme[cpu_end]="#ffb68c"
+
+# Memory colors
+theme[mem_box]="#f6b8a9"
+theme[mem_start]="#f6b8a9"
+theme[mem_mid]="#ffb2b7"
+theme[mem_end]="#ffb68c"
+
+# Network colors
+theme[net_box]="#ffb68c"
+theme[net_start]="#ffb68c"
+theme[net_mid]="#f6b8a9"
+theme[net_end]="#ffb2b7"
+
+# Process box
+theme[proc_box]="#ffb2b7"
+
+# Disk colors
+theme[div_line]="#554243"
+theme[temp_start]="#ffb2b7"
+theme[temp_mid]="#f6b8a9"
+theme[temp_end]="#ffb68c"
+
+# Battery colors
+theme[bat_start]="#ffb2b7"
+theme[bat_mid]="#f6b8a9"
+theme[bat_end]="#ffb68c"
+
+# Miscellaneous
+theme[overlay]="#362627"
+theme[ CPU ]="#ffb2b7"

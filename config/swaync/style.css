@@ -1,0 +1,227 @@
+@import url("colors.css");
+
+/* =========================================
+   GLOBAL
+   ========================================= */
+
+* {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 12px;
+    transition: background-color 180ms ease,
+                border-color 180ms ease,
+                color 180ms ease;
+}
+
+/* =========================================
+   NOTIFICATION POPUPS
+   ========================================= */
+
+.notification-row {
+    outline: none;
+    margin: 5px 7px;
+}
+
+.notification-row:focus,
+.notification-row:hover {
+    background: transparent;
+}
+
+.notification {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    margin: 0;
+    padding: 0;
+}
+
+.notification-content {
+    background: @noti-bg;
+    border: 1px solid @noti-border;
+    border-radius: 12px;
+    padding: 10px;
+    margin: 0;
+}
+
+.notification-content:hover {
+    background: @noti-bg-hover;
+    border-color: @accent;
+}
+
+.summary {
+    color: @text-color;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.body {
+    color: @text-secondary;
+    font-size: 11px;
+    margin-top: 4px;
+}
+
+.time {
+    color: @text-secondary;
+    font-size: 10px;
+}
+
+.image {
+    margin-right: 10px;
+}
+
+/* =========================================
+   CLOSE BUTTON
+   ========================================= */
+
+.close-button {
+    background: @noti-bg-hover;
+    color: @text-secondary;
+    border: none;
+    border-radius: 50%;
+    padding: 3px;
+    margin: 4px;
+}
+
+.close-button:hover {
+    background: @critical;
+    color: @cc-bg;
+}
+
+/* =========================================
+   NOTIFICATION ACTIONS
+   ========================================= */
+
+.notification-action {
+    background: @noti-bg-hover;
+    color: @text-color;
+    border: 1px solid @noti-border;
+    border-radius: 8px;
+    padding: 5px 9px;
+    margin: 5px 4px 0 0;
+}
+
+.notification-action:hover {
+    background: @accent;
+    color: @accent-text;
+    border-color: @accent;
+}
+
+/* =========================================
+   CONTROL CENTER
+   ========================================= */
+
+.control-center {
+    background: @cc-bg;
+    color: @text-color;
+    border: 1px solid @noti-border;
+    border-radius: 16px;
+    padding: 12px;
+    box-shadow: none;
+}
+
+.control-center-list {
+    background: transparent;
+}
+
+.control-center-list-placeholder {
+    color: @text-secondary;
+}
+
+/* =========================================
+   TITLE / CLEAR ALL
+   ========================================= */
+
+.widget-title {
+    color: @text-color;
+    font-size: 15px;
+    font-weight: bold;
+    margin: 4px 4px 12px;
+}
+
+.widget-title > button {
+    background: @noti-bg;
+    color: @text-secondary;
+    border: 1px solid @noti-border;
+    border-radius: 8px;
+    padding: 5px 10px;
+}
+
+.widget-title > button:hover {
+    background: @accent;
+    color: @accent-text;
+    border-color: @accent;
+}
+
+/* =========================================
+   DO NOT DISTURB
+   ========================================= */
+
+.widget-dnd {
+    background: @noti-bg;
+    color: @text-color;
+    border: 1px solid @noti-border;
+    border-radius: 10px;
+    padding: 8px 10px;
+    margin: 0 2px 10px;
+}
+
+.widget-dnd > switch {
+    background: @noti-bg-hover;
+    border: 1px solid @noti-border;
+    border-radius: 999px;
+}
+
+.widget-dnd > switch:checked {
+    background: @accent;
+}
+
+.widget-dnd > switch slider {
+    background: @text-color;
+    border-radius: 999px;
+}
+
+.widget-dnd > switch:checked slider {
+    background: @accent-text;
+}
+
+/* =========================================
+   SCROLLBAR
+   ========================================= */
+
+scrollbar {
+    background: transparent;
+}
+
+scrollbar slider {
+    background: @noti-border;
+    border-radius: 999px;
+    min-width: 4px;
+}
+
+scrollbar slider:hover {
+    background: @accent;
+}
+
+/* =========================================
+   CRITICAL NOTIFICATIONS
+   ========================================= */
+
+.notification-row:has(.notification.critical) .notification-content {
+    border-color: @critical;
+}
+
+/* =========================================
+   GENERAL BUTTONS / TOOLTIPS
+   ========================================= */
+
+button {
+    outline: none;
+    box-shadow: none;
+}
+
+tooltip {
+    background: @noti-bg;
+    color: @text-color;
+    border: 1px solid @noti-border;
+    border-radius: 8px;
+    padding: 6px;
+}
