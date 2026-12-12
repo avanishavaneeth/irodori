@@ -3,11 +3,6 @@
 An adaptive Hyprland desktop: Quickshell + Waybar + Rofi + Kitty, with every colour generated
 from your wallpaper by Matugen (Material You). Calm, rounded, consistent, and Japanese in spirit.
 
-## Design principles
-- **Clarity, deference, depth** (Apple HIG): content first, generous spacing, soft layers.
-- **Material 3 colour roles** (Google): one wallpaper-derived palette drives GTK, Qt, terminal, bar and lock screen.
-- **Japanese 間 (ma)**: restraint and empty space; traditional colour names where possible.
-
 ## Install
 ```bash
 git clone https://github.com/<you>/irodori.git ~/irodori
